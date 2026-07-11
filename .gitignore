@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+recommender.db
+.streamlit/secrets.toml
+*.log
+*.tmp
+.DS_Store
+model/*.pkl
+!model/.gitkeep

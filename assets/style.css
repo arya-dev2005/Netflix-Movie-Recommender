@@ -1,0 +1,275 @@
+:root {
+  --bg: #0e0e0e;
+  --bg-elevated: rgba(31, 31, 31, 0.94);
+  --bg-soft: #171717;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #f5f5f1;
+  --muted: #b7b7b7;
+  --accent: #e50914;
+  --accent-strong: #b20710;
+  --accent-soft: rgba(229, 9, 20, 0.18);
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  --radius: 18px;
+}
+
+html, body, [class*="css"] {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(229, 9, 20, 0.16), transparent 28%),
+    linear-gradient(180deg, #101010 0%, #090909 100%);
+  color: var(--text);
+}
+
+section.main {
+  background: transparent;
+}
+
+div[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #121212 0%, #0a0a0a 100%);
+  border-right: 1px solid var(--border);
+}
+
+.sidebar-brand {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 2rem;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 0.2rem;
+}
+
+.sidebar-section {
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.sidebar-item {
+  padding: 0.75rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  margin-bottom: 0.6rem;
+}
+
+.sidebar-item span {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.hero-banner {
+  padding: 2rem 2rem 1.5rem;
+  border-radius: 28px;
+  background:
+    linear-gradient(135deg, rgba(229, 9, 20, 0.18), rgba(0, 0, 0, 0.12)),
+    rgba(17, 17, 17, 0.78);
+  border: 1px solid rgba(229, 9, 20, 0.16);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+}
+
+.hero-banner h1 {
+  margin: 0.2rem 0 0.6rem;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  letter-spacing: 0.08em;
+  line-height: 0.96;
+}
+
+.hero-banner p,
+.hero-kicker {
+  color: var(--muted);
+  max-width: 780px;
+}
+
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 0.75rem;
+  color: #ff9aa1;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.25rem;
+}
+
+.kpi {
+  padding: 1rem 1.1rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.kpi span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.84rem;
+  margin-bottom: 0.35rem;
+}
+
+.kpi strong {
+  font-size: 1.65rem;
+  color: var(--text);
+}
+
+.netflix-card {
+  min-height: 290px;
+  padding: 1rem;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(34, 34, 34, 0.96), rgba(21, 21, 21, 0.96));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  overflow: hidden;
+}
+
+.netflix-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(229, 9, 20, 0.35);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.card-title {
+  margin: 0.15rem 0 0.4rem;
+  font-size: 1.18rem;
+  color: var(--text);
+}
+
+.card-type {
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.meta-row {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  color: #dddddd;
+  font-size: 0.83rem;
+  margin-bottom: 0.8rem;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.8rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #f1f1f1;
+  font-size: 0.74rem;
+}
+
+.netflix-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.35);
+  animation: pulse 2.8s ease-in-out infinite;
+}
+
+.card-description {
+  color: #d7d7d7;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+button[kind="primary"] {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong)) !important;
+  border: none !important;
+  color: white !important;
+}
+
+button[kind="secondary"] {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+button {
+  border-radius: 999px !important;
+}
+
+input, textarea, [data-baseweb="select"] > div {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+div[data-testid="stSlider"] [role="slider"] {
+  background: var(--accent) !important;
+}
+
+div[data-testid="stExpander"] {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+div[data-testid="stExpander"] summary {
+  color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b4b4b;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+@media (max-width: 900px) {
+  .hero-banner {
+    padding: 1.4rem;
+  }
+
+  .netflix-card {
+    min-height: unset;
+  }
+}
